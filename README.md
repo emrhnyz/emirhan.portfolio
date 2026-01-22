@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Emirhan Yıldız | Electrical & Electronics Engineering Student & Embedded Systems Enthusiast
 
-## Getting Started
+Welcome to my professional portfolio! This project showcases my journey as an Electrical and Electronics Engineering student, highlighting my expertise in embedded systems, software development, and Web3 technologies.
 
-First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 About the Project
+This portfolio is built with **Next.js 15**, **Tailwind CSS**, and **Framer Motion** to provide a high-performance, aesthetically pleasing, and interactive user experience. It serves as a central hub for my technical projects, hardware designs, and software contributions.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Key Features:
+- **Interactive Skill Modules:** Detailed breakdown of my expertise in Embedded Systems, Automation, Software, and Web3.
+- **Dynamic Project Pages:** Each project includes technical specifications, hardware stack, software stack, and schematic descriptions.
+- **Live Code Fetching:** Technical source codes are fetched dynamically from the repository to ensure the latest version is always displayed.
+- **Modern UI/UX:** A dark-themed, mobile-responsive design with smooth animations and professional aesthetics.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠 Technical Stack
 
-To learn more about Next.js, take a look at the following resources:
+### Frontend & Design
+* **Framework:** Next.js (App Router)
+* **Styling:** Tailwind CSS
+* **Animations:** Framer Motion
+* **Icons:** Lucide React
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Engineering & Development (Showcased in Projects)
+* **Languages:** C, C++, C#, Python
+* **Hardware:** ESP32, STM32, Arduino, Raspberry Pi
+* **Tools:** EasyEDA, Unity, Selenium, MQTT, Git
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 📁 Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+├── public/
+│   ├── codes/          # Source code files (.ino, .py, .c) fetched by the UI
+│   ├── schematics/     # Technical circuit diagrams
+│   └── projeler/       # Project showcase images
+├── src/
+│   ├── app/            # Next.js App Router (Pages & Layouts)
+│   │   ├── proje/      # Dynamic project detail routing
+│   │   └── data.ts     # Central project data management
