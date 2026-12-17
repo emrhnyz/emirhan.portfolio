@@ -11,20 +11,20 @@ export type ExperienceItem = {
 
 export const experienceItems: ExperienceItem[] = [
   {
-    id: "university",
-    period: "2022 — Present",
-    type: "education",
+    id: "orion-robot-team",
+    period: "2024 — 2025",
+    type: "project",
     title: {
-      tr: "Elektrik-Elektronik Mühendisliği",
-      en: "Electrical & Electronics Engineering",
+      tr: "Orion Robot Takımı Üyesi",
+      en: "Orion Robot Team Member",
     },
     organization: {
-      tr: "Üniversite",
-      en: "University",
+      tr: "DPÜ Robot ve Otomasyon Topluluğu",
+      en: "DPÜ Robotics & Automation Society",
     },
     description: {
-      tr: "Gömülü sistemler, sinyal işleme ve elektronik devre tasarımı alanlarında akademik eğitim.",
-      en: "Academic training in embedded systems, signal processing, and electronic circuit design.",
+      tr: "TEKNOFEST’e hazırlanan okul takımında robot kol, örümcek robot ve benzeri mekanik-elektronik sistemlerin tasarımı, montajı ve kontrolünde görev aldım.",
+      en: "Worked on the university team preparing for TEKNOFEST, contributing to the design, assembly, and control of robotic arms, spider robots, and related mechatronic systems.",
     },
   },
   {
@@ -42,6 +42,23 @@ export const experienceItems: ExperienceItem[] = [
     description: {
       tr: "Arduino, ESP32 ve STM32 tabanlı IoT prototipleri, motor kontrol sistemleri ve sensör entegrasyonları.",
       en: "IoT prototypes with Arduino, ESP32, and STM32, motor control systems, and sensor integrations.",
+    },
+  },
+  {
+    id: "university",
+    period: "2022 — Present",
+    type: "education",
+    title: {
+      tr: "Elektrik-Elektronik Mühendisliği",
+      en: "Electrical & Electronics Engineering",
+    },
+    organization: {
+      tr: "Üniversite",
+      en: "University",
+    },
+    description: {
+      tr: "Gömülü sistemler, sinyal işleme ve elektronik devre tasarımı alanlarında akademik eğitim.",
+      en: "Academic training in embedded systems, signal processing, and electronic circuit design.",
     },
   },
 ];
