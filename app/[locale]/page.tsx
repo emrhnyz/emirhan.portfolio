@@ -114,6 +114,16 @@ export default async function HomePage({
                   <h3 className="text-2xl">{t(item.title, l)}</h3>
                   <p className="mt-1.5 font-medium">{t(item.organization, l)}</p>
                   <p className="mt-3 text-slate max-w-[42em]">{t(item.description, l)}</p>
+                  {item.proofUrl && (
+                    <a
+                      href={item.proofUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="link mt-3 inline-block font-bold text-blue"
+                    >
+                      {uiText("experience", "proof", l)}
+                    </a>
+                  )}
                 </div>
               </li>
             ))}

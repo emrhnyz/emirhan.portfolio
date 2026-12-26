@@ -6,10 +6,30 @@ export type ExperienceItem = {
   title: LocalizedString;
   organization: LocalizedString;
   description: LocalizedString;
-  type: "education" | "work" | "project";
+  type: "education" | "work" | "project" | "award";
+  /** Page where the entry can be checked, e.g. a certificate. */
+  proofUrl?: string;
 };
 
 export const experienceItems: ExperienceItem[] = [
+  {
+    id: "teknofest-2025",
+    period: { tr: "2025", en: "2025" },
+    type: "award",
+    title: {
+      tr: "TEKNOFEST 2025 Finalisti",
+      en: "TEKNOFEST 2025 Finalist",
+    },
+    organization: {
+      tr: "Üniversite Öğrencileri Araştırma Proje Yarışmaları (2242)",
+      en: "University Students Research Project Competitions (2242)",
+    },
+    description: {
+      tr: "Sosyal Yenilikçilik ve Girişimcilik kategorisinde finale kaldım.",
+      en: "Reached the final in the Social Innovation and Entrepreneurship category.",
+    },
+    proofUrl: "https://drdogrulama.sanayi.gov.tr/tr/verify/61251571549717/",
+  },
   {
     id: "orion-robot-team",
     period: { tr: "2024 – 2025", en: "2024 – 2025" },

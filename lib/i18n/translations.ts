@@ -3,8 +3,8 @@ import type { Locale } from "./types";
 export const ui = {
   seo: {
     home: {
-      tr: "Kütahya Dumlupınar Üniversitesi Elektrik-Elektronik Mühendisliği öğrencisi Emirhan Yıldız: gömülü sistemler, devre tasarımı, yazılım ve Web3 çalışmaları.",
-      en: "Emirhan Yıldız, Electrical & Electronics Engineering student at Kütahya Dumlupınar University: embedded systems, circuit design, software, and Web3 work.",
+      tr: "Kütahya Dumlupınar Üniversitesi Elektrik-Elektronik Mühendisliği öğrencisi ve TEKNOFEST 2025 finalisti Emirhan Yıldız: gömülü sistemler, devre tasarımı, yazılım ve Web3 çalışmaları.",
+      en: "Emirhan Yıldız, Electrical & Electronics Engineering student at Kütahya Dumlupınar University and TEKNOFEST 2025 finalist: embedded systems, circuit design, software, and Web3 work.",
     },
     projects: {
       tr: "Emirhan Yıldız’ın projeleri: devre şemaları, kaynak kodları ve parça listeleri.",
@@ -26,8 +26,8 @@ export const ui = {
       en: "Electrical & Electronics Engineering Student",
     },
     intro: {
-      tr: "Elektrik-elektronik mühendisliği öğrencisiyim. Devreyi kuruyor, onu çalıştıran kodu yazıyorum.",
-      en: "I study electrical and electronics engineering. I build the circuit and write the code that runs it.",
+      tr: "Elektrik-elektronik mühendisliği öğrencisi ve TEKNOFEST 2025 finalistiyim. Devreyi kuruyor, onu çalıştıran kodu yazıyorum.",
+      en: "I’m an electrical and electronics engineering student and a TEKNOFEST 2025 finalist. I build the circuit and write the code that runs it.",
     },
     projects: { tr: "Projelere bak", en: "See projects" },
     cv: { tr: "CV", en: "CV" },
@@ -75,6 +75,7 @@ export const ui = {
   },
   experience: {
     title: { tr: "Deneyim ve eğitim", en: "Experience and education" },
+    proof: { tr: "Sertifikayı doğrula", en: "Verify the certificate" },
   },
   contact: {
     title: { tr: "Bana yaz", en: "Write to me" },
