@@ -2,8 +2,6 @@ import type { LocalizedString } from "@/lib/i18n/types";
 
 export type SkillCategory = {
   id: string;
-  icon: string;
-  color: string;
   title: LocalizedString;
   description: LocalizedString;
   items: LocalizedString[];
@@ -12,65 +10,59 @@ export type SkillCategory = {
 export const skillCategories: SkillCategory[] = [
   {
     id: "embedded",
-    icon: "cpu",
-    color: "emerald",
     title: { tr: "Gömülü Sistemler", en: "Embedded Systems" },
     description: {
-      tr: "Elektronik devre tasarımı ve düşük seviyeli yazılım geliştirme. Donanım-yazılım entegrasyonunda optimize çözümler.",
-      en: "Electronic circuit design and low-level software development. Optimized hardware-software integration solutions.",
+      tr: "Mikrodenetleyiciye bağlı motor, sensör ve ekranları çalıştıran kodu yazıyorum.",
+      en: "I write the code that runs motors, sensors, and displays on microcontrollers.",
     },
     items: [
-      { tr: "ESP32 & Arduino", en: "ESP32 & Arduino" },
-      { tr: "STM32 Kontrol", en: "STM32 Control" },
-      { tr: "IoT Mimarisi", en: "IoT Architecture" },
-      { tr: "Sensör Entegrasyonu", en: "Sensor Integration" },
-    ],
-  },
-  {
-    id: "software",
-    icon: "code",
-    color: "blue",
-    title: { tr: "Yazılım Geliştirme", en: "Software Development" },
-    description: {
-      tr: "C# uygulamaları, Unity ile interaktif prototipler ve modern web teknolojileri geliştiriyorum.",
-      en: "I build C# applications, interactive prototypes with Unity, and modern web technologies.",
-    },
-    items: [
-      { tr: "C# Uygulamaları", en: "C# Applications" },
-      { tr: "Unity 2D Oyunlar", en: "Unity 2D Games" },
-      { tr: "Next.js & React", en: "Next.js & React" },
+      { tr: "Arduino", en: "Arduino" },
+      { tr: "ESP32", en: "ESP32" },
       { tr: "C / C++", en: "C / C++" },
-    ],
-  },
-  {
-    id: "web3",
-    icon: "globe",
-    color: "purple",
-    title: { tr: "Web3 & Blockchain", en: "Web3 & Blockchain" },
-    description: {
-      tr: "Yeni nesil blockchain ağlarını takip ediyor, topluluk odaklı Web3 projelerinde teknik katkı sağlıyorum.",
-      en: "I follow next-gen blockchain networks and contribute technically to community-driven Web3 projects.",
-    },
-    items: [
-      { tr: "Smart Contracts", en: "Smart Contracts" },
-      { tr: "Yeni Nesil Ağlar", en: "Next-gen Networks" },
-      { tr: "Topluluk Teknolojileri", en: "Community Tech" },
+      { tr: "I2C ve Bluetooth", en: "I2C and Bluetooth" },
+      { tr: "sensör entegrasyonu", en: "sensor integration" },
     ],
   },
   {
     id: "electronics",
-    icon: "zap",
-    color: "amber",
     title: { tr: "Elektronik Tasarım", en: "Electronics Design" },
     description: {
-      tr: "Devre şeması tasarımı, PCB prototipleme ve donanım test süreçlerinde çalışıyorum.",
-      en: "I work on circuit schematic design, PCB prototyping, and hardware testing processes.",
+      tr: "Şemayı çiziyor, prototipi kurup lehimliyor ve test ediyorum.",
+      en: "I draw the schematic, then build, solder, and test the prototype.",
     },
     items: [
-      { tr: "Devre Tasarımı", en: "Circuit Design" },
-      { tr: "Motor Sürücüleri", en: "Motor Drivers" },
-      { tr: "Güç Yönetimi", en: "Power Management" },
-      { tr: "Prototip Üretimi", en: "Prototype Manufacturing" },
+      { tr: "Devre şeması", en: "Circuit schematics" },
+      { tr: "PCB prototipleme", en: "PCB prototyping" },
+      { tr: "motor sürücüleri", en: "motor drivers" },
+      { tr: "güç regülasyonu", en: "power regulation" },
+    ],
+  },
+  {
+    id: "software",
+    title: { tr: "Yazılım Geliştirme", en: "Software Development" },
+    description: {
+      tr: "Python ile masaüstü araçları, Next.js ve React ile web uygulamaları yapıyorum.",
+      en: "I make desktop tools with Python and web apps with Next.js and React.",
+    },
+    items: [
+      { tr: "Python", en: "Python" },
+      { tr: "TypeScript", en: "TypeScript" },
+      { tr: "Next.js ve React", en: "Next.js and React" },
+      { tr: "C#", en: "C#" },
+    ],
+  },
+  {
+    id: "web3",
+    title: { tr: "Web3 & Blockchain", en: "Web3 & Blockchain" },
+    description: {
+      tr: "Akıllı kontratları yazıp test ediyor, cüzdanla çalışan arayüzlerini geliştiriyorum.",
+      en: "I write and test smart contracts and build the wallet-connected interfaces for them.",
+    },
+    items: [
+      { tr: "Solidity", en: "Solidity" },
+      { tr: "Cairo / Starknet", en: "Cairo / Starknet" },
+      { tr: "Hardhat ve Foundry", en: "Hardhat and Foundry" },
+      { tr: "wagmi / viem", en: "wagmi / viem" },
     ],
   },
 ];

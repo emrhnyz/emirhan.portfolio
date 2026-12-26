@@ -2,7 +2,7 @@ import type { LocalizedString } from "@/lib/i18n/types";
 
 export type ExperienceItem = {
   id: string;
-  period: string;
+  period: LocalizedString;
   title: LocalizedString;
   organization: LocalizedString;
   description: LocalizedString;
@@ -12,7 +12,7 @@ export type ExperienceItem = {
 export const experienceItems: ExperienceItem[] = [
   {
     id: "orion-robot-team",
-    period: "2024 — 2025",
+    period: { tr: "2024 – 2025", en: "2024 – 2025" },
     type: "project",
     title: {
       tr: "Orion Robot Takımı Üyesi",
@@ -29,7 +29,7 @@ export const experienceItems: ExperienceItem[] = [
   },
   {
     id: "embedded-projects",
-    period: "2023 — Present",
+    period: { tr: "2023 – Devam ediyor", en: "2023 – Present" },
     type: "project",
     title: {
       tr: "Gömülü Sistem Projeleri",
@@ -46,15 +46,15 @@ export const experienceItems: ExperienceItem[] = [
   },
   {
     id: "university",
-    period: "2022 — Present",
+    period: { tr: "2022 – Devam ediyor", en: "2022 – Present" },
     type: "education",
     title: {
       tr: "Elektrik-Elektronik Mühendisliği",
       en: "Electrical & Electronics Engineering",
     },
     organization: {
-      tr: "Üniversite",
-      en: "University",
+      tr: "Kütahya Dumlupınar Üniversitesi",
+      en: "Kütahya Dumlupınar University",
     },
     description: {
       tr: "Gömülü sistemler, sinyal işleme ve elektronik devre tasarımı alanlarında akademik eğitim.",

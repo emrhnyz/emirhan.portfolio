@@ -1,90 +1,97 @@
 import type { Locale } from "./types";
 
 export const ui = {
+  seo: {
+    home: {
+      tr: "Kütahya Dumlupınar Üniversitesi Elektrik-Elektronik Mühendisliği öğrencisi Emirhan Yıldız: gömülü sistemler, devre tasarımı, yazılım ve Web3 çalışmaları.",
+      en: "Emirhan Yıldız, Electrical & Electronics Engineering student at Kütahya Dumlupınar University: embedded systems, circuit design, software, and Web3 work.",
+    },
+    projects: {
+      tr: "Emirhan Yıldız’ın projeleri: devre şemaları, kaynak kodları ve parça listeleri.",
+      en: "Projects by Emirhan Yıldız, with circuit schematics, source code, and parts lists.",
+    },
+  },
   nav: {
-    home: { tr: "Ana Sayfa", en: "Home" },
-    about: { tr: "Hakkımda", en: "About" },
-    skills: { tr: "Yetenekler", en: "Skills" },
+    home: { tr: "Ana sayfa", en: "Home" },
     projects: { tr: "Projeler", en: "Projects" },
+    about: { tr: "Hakkımda", en: "About" },
     experience: { tr: "Deneyim", en: "Experience" },
     contact: { tr: "İletişim", en: "Contact" },
+    menu: { tr: "Menü", en: "Menu" },
+    language: { tr: "Dil", en: "Language" },
   },
   hero: {
-    greeting: { tr: "Merhaba, ben", en: "Hi, I'm" },
     role: {
       tr: "Elektrik-Elektronik Mühendisliği Öğrencisi",
       en: "Electrical & Electronics Engineering Student",
     },
-    tagline: {
-      tr: "Donanım ve yazılımı bir araya getirerek gerçek dünyada çalışan ürünler geliştiriyorum.",
-      en: "I build real-world products by bridging hardware and software.",
+    intro: {
+      tr: "Elektrik-elektronik mühendisliği öğrencisiyim. Devreyi kuruyor, onu çalıştıran kodu yazıyorum.",
+      en: "I study electrical and electronics engineering. I build the circuit and write the code that runs it.",
     },
-    viewCv: { tr: "CV Görüntüle", en: "View CV" },
-    viewProjects: { tr: "Projeleri Keşfet", en: "Explore Projects" },
-    scroll: { tr: "Kaydır", en: "Scroll" },
+    projects: { tr: "Projelere bak", en: "See projects" },
+    cv: { tr: "CV", en: "CV" },
   },
-  about: {
-    title: { tr: "Hakkımda", en: "About Me" },
-    subtitle: {
-      tr: "Mühendislik tutkusuyla donanım ve yazılımı birleştiriyorum.",
-      en: "I combine hardware and software with a passion for engineering.",
+  // Direction words also go on the 16x2 display: use only characters in lib/lcd-font.ts
+  drive: {
+    title: { tr: "Bu benim Bluetooth arabam, sürebilirsin", en: "This is my Bluetooth car. Take it for a drive" },
+    hint: {
+      tr: "Düğmeye basılı tut. Komutlar gerçek arabadakiyle aynı.",
+      en: "Press and hold a button. The real car uses the same commands.",
     },
-    body: {
-      tr: "Elektrik-Elektronik Mühendisliği öğrencisi olarak gömülü sistemler, elektronik devre tasarımı ve Web3 teknolojileri üzerine çalışıyorum. Prototip geliştirmeden üretim seviyesine kadar uçtan uca çözümler üretmeyi seviyorum.",
-      en: "As an Electrical & Electronics Engineering student, I work on embedded systems, electronic circuit design, and Web3 technologies. I enjoy delivering end-to-end solutions from prototype to production.",
+    keyboard: {
+      tr: "Bir kez tıkladıktan sonra ok tuşları da çalışır.",
+      en: "After one click the arrow keys work too.",
     },
-  },
-  skills: {
-    title: { tr: "Yetenekler", en: "Skills" },
-    subtitle: {
-      tr: "Teknoloji yığınım ve uzmanlık alanlarım",
-      en: "My tech stack and areas of expertise",
-    },
+    command: { tr: "Komut", en: "Command" },
+    speed: { tr: "Hız", en: "Speed" },
+    forward: { tr: "İleri", en: "Forward" },
+    back: { tr: "Geri", en: "Back" },
+    left: { tr: "Sola", en: "Left" },
+    right: { tr: "Sağa", en: "Right" },
+    stop: { tr: "Dur", en: "Stop" },
   },
   projects: {
     title: { tr: "Projeler", en: "Projects" },
-    subtitle: {
-      tr: "Seçilmiş çalışmalarım ve teknik detaylar",
-      en: "Selected work and technical deep-dives",
+    open: { tr: "Şemasına ve koduna bak", en: "See the schematic and code" },
+    all: { tr: "Bütün projeler", en: "All projects" },
+    parts: { tr: "Parçalar", en: "Parts" },
+    how: { tr: "Nasıl çalışıyor", en: "How it works" },
+    schematic: { tr: "Devre şeması", en: "Circuit schematic" },
+    openImage: { tr: "Büyük aç", en: "Open full size" },
+    code: { tr: "Arduino kodu", en: "Arduino code" },
+    copyCode: { tr: "Kodu kopyala", en: "Copy code" },
+    repository: { tr: "GitHub’da aç", en: "Open on GitHub" },
+  },
+  about: {
+    title: { tr: "Hakkımda", en: "About me" },
+    body: {
+      tr: "Kütahya Dumlupınar Üniversitesi’nde okuyorum. Asıl alanım gömülü sistemler: motor sürücüler, sensörler, ekranlar ve bunları çalıştıran kod. Orion Robot Takımı’nda TEKNOFEST hazırlığı için robot kol ve örümcek robot üzerinde çalıştım. Yazılım tarafında Solidity ve Cairo ile akıllı kontratlar, Next.js ile de arayüzlerini yazıyorum.",
+      en: "I study at Kütahya Dumlupınar University. My main field is embedded systems: motor drivers, sensors, displays, and the code that runs them. With the Orion Robot Team I worked on a robotic arm and a spider robot in preparation for TEKNOFEST. On the software side I write smart contracts in Solidity and Cairo, and their interfaces in Next.js.",
     },
-    viewAll: { tr: "Tüm Projeler", en: "All Projects" },
-    viewProject: { tr: "Detayları Gör", en: "View Details" },
-    backToProjects: { tr: "Projelere Dön", en: "Back to Projects" },
-    backToHome: { tr: "Ana Sayfaya Dön", en: "Back to Home" },
-    notFound: { tr: "Proje bulunamadı", en: "Project not found" },
-    description: { tr: "Açıklama", en: "Description" },
-    schematic: { tr: "Devre Şeması", en: "Circuit Schematic" },
-    sourceCode: { tr: "Kaynak Kod", en: "Source Code" },
-    hardware: { tr: "Donanım", en: "Hardware" },
-    software: { tr: "Yazılım", en: "Software" },
-    repository: { tr: "GitHub Deposu", en: "Repository" },
-    copy: { tr: "Kopyala", en: "Copy" },
-    copied: { tr: "Kopyalandı", en: "Copied" },
-    loadingCode: { tr: "Kod yükleniyor...", en: "Loading code..." },
-    codeNotFound: {
-      tr: "// Kod dosyası bulunamadı.",
-      en: "// Code file not found.",
-    },
+  },
+  skills: {
+    title: { tr: "Neler kullanıyorum", en: "What I work with" },
   },
   experience: {
-    title: { tr: "Deneyim & Eğitim", en: "Experience & Education" },
-    subtitle: {
-      tr: "Akademik yolculuğum ve teknik deneyimlerim",
-      en: "My academic journey and technical experience",
-    },
+    title: { tr: "Deneyim ve eğitim", en: "Experience and education" },
   },
   contact: {
-    title: { tr: "İletişim", en: "Contact" },
-    subtitle: {
-      tr: "Bir proje fikrin mi var? Birlikte çalışalım.",
-      en: "Have a project idea? Let's work together.",
+    title: { tr: "Bana yaz", en: "Write to me" },
+    body: {
+      tr: "Bir proje, staj ya da soru için bana e-posta atabilirsin.",
+      en: "For a project, an internship, or a question, send me an email.",
     },
-    email: { tr: "E-posta", en: "Email" },
-    copyEmail: { tr: "E-postayı Kopyala", en: "Copy Email" },
+    copy: { tr: "Adresi kopyala", en: "Copy address" },
+    copied: { tr: "Kopyalandı", en: "Copied" },
   },
-  footer: {
-    rights: { tr: "Tüm hakları saklıdır.", en: "All rights reserved." },
-    builtWith: { tr: "ile inşa edildi", en: "Built with" },
+  notFound: {
+    title: { tr: "Bu sayfa yok", en: "This page doesn’t exist" },
+    lcd: { tr: "404 Bu sayfa yok", en: "404 No such page" },
+    body: {
+      tr: "Adres değişmiş ya da yanlış yazılmış olabilir.",
+      en: "The address may have changed or been mistyped.",
+    },
   },
 } as const;
 

@@ -1,43 +1,59 @@
-# Emirhan Yıldız | Electrical & Electronics Engineering Student & Embedded Systems Enthusiast
+# emirhanyildiz.com
 
-Welcome to my professional portfolio! This project showcases my journey as an Electrical and Electronics Engineering student, highlighting my expertise in embedded systems, software development, and Web3 technologies.
+Personal portfolio of Emirhan Yıldız, Electrical & Electronics Engineering student. Available in Turkish (`/tr`) and English (`/en`).
 
+**Live:** https://www.emirhanyildiz.com
 
+## Stack
 
-## 🚀 About the Project
-This portfolio is built with **Next.js 15**, **Tailwind CSS**, and **Framer Motion** to provide a high-performance, aesthetically pleasing, and interactive user experience. It serves as a central hub for my technical projects, hardware designs, and software contributions.
+- Next.js 16 (App Router), React 19, TypeScript
+- Tailwind CSS 4
+- No animation or 3D library: the car on the home page is an SVG moved by a small simulation
 
-### Key Features:
-- **Interactive Skill Modules:** Detailed breakdown of my expertise in Embedded Systems, Automation, Software, and Web3.
-- **Dynamic Project Pages:** Each project includes technical specifications, hardware stack, software stack, and schematic descriptions.
-- **Live Code Fetching:** Technical source codes are fetched dynamically from the repository to ensure the latest version is always displayed.
-- **Modern UI/UX:** A dark-themed, mobile-responsive design with smooth animations and professional aesthetics.
+## Run locally
 
----
+```bash
+npm install
+npm run dev
+```
 
-## 🛠 Technical Stack
+Open http://localhost:3000.
 
-### Frontend & Design
-* **Framework:** Next.js (App Router)
-* **Styling:** Tailwind CSS
-* **Animations:** Framer Motion
-* **Icons:** Lucide React
+| Command | What it does |
+|---|---|
+| `npm run dev` | Development server |
+| `npm run build` | Production build |
+| `npm run start` | Serves the production build |
+| `npm run lint` | ESLint |
 
-### Engineering & Development (Showcased in Projects)
-* **Languages:** C, C++, C#, Python
-* **Hardware:** ESP32, STM32, Arduino, Raspberry Pi
-* **Tools:** EasyEDA, Unity, Selenium, MQTT, Git
-
----
-
-## 📁 Project Structure
+## Structure
 
 ```text
-├── public/
-│   ├── codes/          # Source code files (.ino, .py, .c) fetched by the UI
-│   ├── schematics/     # Technical circuit diagrams
-│   └── projeler/       # Project showcase images
-├── src/
-│   ├── app/            # Next.js App Router (Pages & Layouts)
-│   │   ├── proje/      # Dynamic project detail routing
-│   │   └── data.ts     # Central project data management
+app/
+  [locale]/            Pages, layout and 404 for each language
+  sitemap.ts, robots.ts
+components/hero.tsx    The drivable car: commands, speeds and wheels follow bluetoothcar.ino
+components/lcd.tsx     The 16x2 display, drawn from the characters in lib/lcd-font.ts
+components/            Header, footer, project blocks
+content/               Profile, skills, experience and projects
+lib/i18n/              Languages and interface text
+lib/seo.ts             Page titles, share previews, language links
+public/
+  codes/               Source files shown on project pages
+  projeler/            Project photos
+  sematik/             Circuit schematics
+  og/                  Share preview images
+proxy.ts               Redirects to the default language
+```
+
+## Add the CV
+
+Put the file at `public/cv.pdf`. The CV link on the home page appears when the file is there.
+
+## Add a project
+
+1. Create a file in `content/projects/`, using `embedded-proto.ts` as the example.
+2. Add it to the array in `content/projects/index.ts`.
+3. Put photos in `public/projeler/`, schematics in `public/sematik/` and source files in `public/codes/`.
+
+The project page, the sitemap entry and the share preview are generated from that file.
